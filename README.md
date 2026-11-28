@@ -4,7 +4,7 @@
 
 Performance · Battery · System · Cost. Prelaunch portrait talking-head demo. Feedback welcome.
 
-**9:16 · 1080 × 1920 · 60 fps · v1.0.5** · [@adunext](https://motiongit.com/@adunext) · [简体中文](README.zh-CN.md)
+**9:16 · 1080 × 1920 · 60 fps · v1.0.6** · [@adunext](https://motiongit.com/@adunext) · [简体中文](README.zh-CN.md)
 
 Motion templates now support asset APIs for background music, stickers, images and video, with free options. Upgraded templates remain **100% free and open source**. Download the upgrade from the official MotionGit page below. MotionGit links API access to individual accounts to prevent abuse from bulk requests. See MotionGit for the scope of free API usage.
 
@@ -31,7 +31,7 @@ Demo duration: **102.62s**. The documented output is 1080 × 1920, 60 fps. The p
 
 ## Inputs and materials
 
-- **Required:** Your current talking-head video with its original audio for the native presenter workflow.
+- **Optional:** Your current talking-head video with its original audio for the native presenter workflow.
 - **Optional:** Your photos and a title for this work.
 
 Useful for: Performance · Battery · System · Cost. Prelaunch portrait talking-head demo. Feedback welcome.

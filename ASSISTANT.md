@@ -3,7 +3,7 @@
 Performance · Battery · System · Cost. Prelaunch portrait talking-head demo. Feedback welcome.
 
 Template & full download: https://motiongit.com/@adunext/industry-tech-upgrade-or-keep
-Version: 1.0.5
+Version: 1.0.6
 Demo available. Check the official page for current download availability.
 
 ## Technical reference
@@ -17,7 +17,7 @@ Demo available. Check the official page for current download availability.
 
 ## Inputs
 
-- **Required:** Your current talking-head video with its original audio for the native presenter workflow.
+- **Optional:** Your current talking-head video with its original audio for the native presenter workflow.
 - **Optional:** Your photos and a title for this work.
 
 ## Begin production
